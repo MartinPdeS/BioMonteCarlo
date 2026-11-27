@@ -1,0 +1,8 @@
+introduction: |-
+  Trace photon packets through layers with specified refractive indices, scattering and
+  absorption coefficients, and scattering anisotropy. Examine where photons deposit
+  energy as they traverse the stack.
+pypi: false
+quickstart:
+  title: Map absorption in a layered medium
+  source: docs/examples/example_1.py

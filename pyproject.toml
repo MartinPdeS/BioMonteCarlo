@@ -8,3 +8,20 @@ addopts = [
 testpaths = "tests"
 
 minversion = 6.0
+
+[project]
+name = "BioMonteCarlo"
+description = "Monte Carlo photon transport in layered scattering media."
+dynamic = ["version", "dependencies", "optional-dependencies", "classifiers", "authors", "license"]
+requires-python = ">=3.11"
+readme = "README.rst"
+
+[tool.setuptools.dynamic]
+version = {file = "BioMonteCarlo/VERSION"}
+
+[project.urls]
+Documentation = "https://biomontecarlo.readthedocs.io/"
+Repository = "https://github.com/MartinPdeS/BioMonteCarlo"
+
+[dependency-groups]
+readme = ["martinpdes-maintenance @ git+https://github.com/MartinPdeS/MartinPdeS-maintenance.git@1f47c0ca92f8d6fd7440190aa16c7bea662cd26d"]
