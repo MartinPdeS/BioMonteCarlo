@@ -1,6 +1,10 @@
 #!/usr/bin/env python
 # -*- coding: utf-8; py-indent-offset:4 -*-
 
+"""Analyze a layered simulation
+============================
+"""
+
 from BioMonteCarlo.mesh import LayeredMesh
 from BioMonteCarlo.simulation import MonteCarloSimulator
 from BioMonteCarlo.analysis import Analysis

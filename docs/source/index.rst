@@ -1,4 +1,4 @@
-TradeTide's documentation
+BioMonteCarlo documentation
 ============================
 
 **Date**: |today|, **Version**: |version|

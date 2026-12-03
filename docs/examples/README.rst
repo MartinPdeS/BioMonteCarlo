@@ -3,4 +3,4 @@
 Examples
 ========
 
-A gallery of examples and that showcase how TradeTide can be used. Some examples demonstrate the use of the API in general and some demonstrate specific applications in tutorial form.
+Simulate photon transport through layered scattering media.

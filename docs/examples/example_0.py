@@ -1,6 +1,11 @@
 #!/usr/bin/env python
 # -*- coding: utf-8; py-indent-offset:4 -*-
 
+"""Simulate photon transport
+=========================
+"""
+
+from BioMonteCarlo.analysis import Analysis
 from BioMonteCarlo.mesh import LayeredMesh
 from BioMonteCarlo.simulation import MonteCarloSimulator
 
@@ -26,5 +31,5 @@ simulator.run()
 simulator.plot_photon_paths()
 
 # Plot the absorption profile across layers
-simulator.plot_absorption_profile()
+Analysis(simulator).absorption_profile()
 # -

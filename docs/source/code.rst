@@ -1,15 +1,25 @@
-:orphan:
-
 .. _source_code:
 
-Source code
-===========
+API reference
+=============
 
+Photon transport
+----------------
 
-BackTester
-~~~~~~~~~~
+.. autosummary::
+   :toctree: generated
+   :nosignatures:
 
- .. autoclass:: TradeTide.backtester.BackTester
-     :members:
-     :inherited-members:
-     :member-order: bysource
+   BioMonteCarlo.simulation.MonteCarloSimulator
+   BioMonteCarlo.mesh.LayeredMesh
+   BioMonteCarlo.photon.Photon
+   BioMonteCarlo.henyey_greenstein.sample_henyey_greenstein
+
+Analysis
+--------
+
+.. autosummary::
+   :toctree: generated
+   :nosignatures:
+
+   BioMonteCarlo.analysis.Analysis
