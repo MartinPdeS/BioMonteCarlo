@@ -24,4 +24,4 @@ Documentation = "https://biomontecarlo.readthedocs.io/"
 Repository = "https://github.com/MartinPdeS/BioMonteCarlo"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance==0.2.4"]
+readme = ["martinpdes-maintenance"]
