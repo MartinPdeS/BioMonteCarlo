@@ -5,17 +5,9 @@ BioMonteCarlo
    :alt: BioMonteCarlo logo
    :width: 100%
 
-.. list-table::
-   :width: 100%
-   :widths: 35 65
-   :header-rows: 1
-
-   * - Badge
-     - Status
-   * - Documentation
-     - |mps-docs|
-
 Monte Carlo photon transport in layered scattering media.
+
+|mps-docs|
 
 Trace photon packets through layers with specified refractive indices, scattering and
 absorption coefficients, and scattering anisotropy. Examine where photons deposit
@@ -95,6 +87,6 @@ License
 See the `BioMonteCarlo license <https://github.com/MartinPdeS/BioMonteCarlo/blob/HEAD/LICENSE>`__ for terms of use.
 
 
-.. |mps-docs| image:: https://img.shields.io/badge/docs-read-blue.svg
+.. |mps-docs| image:: https://img.shields.io/badge/Docs-read-282D35?style=flat&labelColor=282D35&logoColor=white&label=Docs&logo=readthedocs&color=505E70
    :alt: Documentation
    :target: https://biomontecarlo.readthedocs.io/
