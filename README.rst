@@ -7,11 +7,11 @@ BioMonteCarlo
 
 Monte Carlo photon transport in layered scattering media.
 
-|mps-docs|
-
 Trace photon packets through layers with specified refractive indices, scattering and
 absorption coefficients, and scattering anisotropy. Examine where photons deposit
 energy as they traverse the stack.
+
+|mps-docs|
 
 Installation
 ------------
@@ -21,23 +21,21 @@ Requires Python ``>=3.11``.
 
 For an editable source installation:
 
-.. code-block:: console
+.. code-block:: bash
 
-   $ git clone https://github.com/MartinPdeS/BioMonteCarlo.git
-   $ cd BioMonteCarlo
-   $ python -m pip install -e .
+   git clone https://github.com/MartinPdeS/BioMonteCarlo.git
+   cd BioMonteCarlo
+   python -m pip install -e .
 
 Map absorption in a layered medium
 ----------------------------------
+
+Analyze a layered simulation
 
 .. code-block:: python
 
    #!/usr/bin/env python
    # -*- coding: utf-8; py-indent-offset:4 -*-
-
-   """Analyze a layered simulation
-   ============================
-   """
 
    from BioMonteCarlo.mesh import LayeredMesh
    from BioMonteCarlo.simulation import MonteCarloSimulator
@@ -75,6 +73,8 @@ Map absorption in a layered medium
    analysis.plot_layered_absorption_map()
    # -
 
+`View the example source <https://github.com/MartinPdeS/BioMonteCarlo/blob/HEAD/docs/examples/example_1.py>`__.
+
 Documentation
 -------------
 
@@ -84,9 +84,10 @@ examples and look up the inputs and return values of individual functions.
 License
 -------
 
-See the `BioMonteCarlo license <https://github.com/MartinPdeS/BioMonteCarlo/blob/HEAD/LICENSE>`__ for terms of use.
+Read the `BioMonteCarlo license <https://github.com/MartinPdeS/BioMonteCarlo/blob/HEAD/LICENSE>`__.
 
 
 .. |mps-docs| image:: https://img.shields.io/badge/Docs-read-282D35?style=flat&labelColor=282D35&logoColor=white&label=Docs&logo=readthedocs&color=505E70
+   :height: 22px
    :alt: Documentation
    :target: https://biomontecarlo.readthedocs.io/
