@@ -27,8 +27,12 @@ mesh.add_layer(15, n=1.4, mu_s=10, mu_a=100.1, g=0.9)
 simulator = MonteCarloSimulator(mesh, 100, initial_photon_direction=[0, 0, 1])
 simulator.run()
 
+# %%
+
 # Plot the paths of the first 100 photons
 simulator.plot_photon_paths()
+
+# %%
 
 # Plot the absorption profile across layers
 Analysis(simulator).absorption_profile()

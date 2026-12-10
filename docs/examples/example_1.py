@@ -38,5 +38,6 @@ analysis = Analysis(simulator)
 # To plot the distribution of penetration depths
 # analysis.penetration_depth_distribution()
 
+# %%
 analysis.plot_layered_absorption_map()
 # -
