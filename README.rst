@@ -1,7 +1,11 @@
 BioMonteCarlo
 =============
 
-.. image:: https://raw.githubusercontent.com/MartinPdeS/BioMonteCarlo/HEAD/docs/images/logo.png
+.. image:: https://raw.githubusercontent.com/MartinPdeS/BioMonteCarlo/HEAD/docs/images/logo-light.svg#gh-light-mode-only
+   :alt: BioMonteCarlo logo
+   :width: 100%
+
+.. image:: https://raw.githubusercontent.com/MartinPdeS/BioMonteCarlo/HEAD/docs/images/logo-dark.svg#gh-dark-mode-only
    :alt: BioMonteCarlo logo
    :width: 100%
 
